@@ -1,0 +1,7 @@
+{
+  "name": "SnapSync AI",
+  "description": "Scan QR codes to automatically create and organize Google Photos albums using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
